@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="./seda-digital.png" width="100%" alt="Ondas digitales de luz violeta y cian" />
+  <img src="./seda-estelar.gif" width="100%" alt="Cinta digital violeta y cian con estrellas animadas" />
 
   # Hola, soy Guery-dev
 
@@ -63,15 +63,6 @@ Aplicación para gestionar tareas y practicar arquitectura web con Express.
 `JavaScript` `Node.js` `Express`
 
 [Ver repositorio](https://github.com/gueryR-1/TodoList-Express)
-
-## Actividad
-
-<div align="center">
-
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gueryR-1&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&icon_color=22d3ee&locale=es" alt="Estadísticas de GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gueryR-1&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&locale=es" alt="Lenguajes más utilizados" />
-
-</div>
 
 ---
 
